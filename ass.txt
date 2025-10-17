@@ -1,0 +1,16 @@
+            **ASSIGMENT**
+
+
+
+
+**1:**5 Examples of data in my daily life
+
+1] Health data :walk 6,540 steps, 209/160KCAL   [
+2] Marital statues: married   [qualitative
+3] Numbers of children:   2 [quantitative data-numeric,discrete
+4] communication data: 3missed calls, 25watsapp messages
+5]Names of children: Adeyemi, Bayonle, Modupe.[qualitative data category]
+
+
+2: Type of analytics that can be applied to
+   Health data -Descriptive Analytics
